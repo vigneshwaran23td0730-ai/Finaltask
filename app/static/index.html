@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software Tool Search</title>
+<style>
+  body { font-family: system-ui, "Segoe UI", sans-serif; background: #f5f6f8; color: #1c2230; margin: 0; padding: 32px 16px; }
+  main { max-width: 640px; margin: auto; }
+  form { display: flex; gap: 8px; }
+  input { flex: 1; padding: 12px; font-size: 16px; border: 1px solid #c5cad3; border-radius: 8px; }
+  button { padding: 12px 20px; font-size: 16px; border: 0; border-radius: 8px; background: #2456d6; color: #fff; cursor: pointer; }
+  li { background: #fff; border: 1px solid #e1e4ea; border-radius: 8px; padding: 12px 16px; margin-top: 10px; display: flex; justify-content: space-between; gap: 12px; }
+  ol { list-style: none; padding: 0; }
+  small { color: #5d6678; display: block; }
+  a { color: #2456d6; font-weight: 600; }
+  #message { color: #5d6678; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Software Tool Search</h1>
+  <form id="form">
+    <input id="query" placeholder="e.g. Create a logo and video" autofocus>
+    <button>Search</button>
+  </form>
+  <p id="message"></p>
+  <ol id="results"></ol>
+</main>
+<script>
+const form = document.getElementById("form");
+const message = document.getElementById("message");
+const list = document.getElementById("results");
+
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  list.replaceChildren();
+  message.textContent = "Searching...";
+  try {
+    const response = await fetch("/search", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ query: document.getElementById("query").value }),
+    });
+    const data = await response.json();
+    if (!response.ok) { message.textContent = data.error; return; }
+    message.textContent = data.length ? data.length + " result(s)" : "No matching tools found.";
+    for (const tool of data) {
+      const item = document.createElement("li");
+      const left = document.createElement("div");
+      const link = document.createElement("a");
+      link.href = tool.url; link.target = "_blank"; link.rel = "noopener"; link.textContent = tool.name;
+      const category = document.createElement("small");
+      category.textContent = tool.category;
+      const score = document.createElement("span");
+      score.textContent = tool.score;
+      left.append(link, category);
+      item.append(left, score);
+      list.append(item);
+    }
+  } catch (error) {
+    message.textContent = "Could not reach the server.";
+  }
+});
+</script>
+</body>
+</html>

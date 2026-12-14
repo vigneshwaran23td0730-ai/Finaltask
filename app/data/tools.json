@@ -1,0 +1,472 @@
+[
+  {
+    "name": "Canva",
+    "category": "Design",
+    "description": "Drag-and-drop design tool for flyers, posters, logos, social posts and simple videos.",
+    "keywords": [
+      "design",
+      "flyer",
+      "logo",
+      "video",
+      "poster",
+      "presentation",
+      "social media",
+      "graphic design",
+      "brochure"
+    ],
+    "url": "https://www.canva.com"
+  },
+  {
+    "name": "Adobe Express",
+    "category": "Design",
+    "description": "Quick templates for flyers, logos, social graphics and short videos.",
+    "keywords": [
+      "design",
+      "flyer",
+      "logo",
+      "poster",
+      "video",
+      "social media",
+      "graphic design"
+    ],
+    "url": "https://www.adobe.com/express"
+  },
+  {
+    "name": "VistaCreate",
+    "category": "Design",
+    "description": "Template-based maker for flyers, posters and social media graphics.",
+    "keywords": [
+      "design",
+      "flyer",
+      "poster",
+      "banner",
+      "social media"
+    ],
+    "url": "https://create.vista.com"
+  },
+  {
+    "name": "Visme",
+    "category": "Design",
+    "description": "Create infographics, presentations, flyers and reports.",
+    "keywords": [
+      "infographic",
+      "presentation",
+      "flyer",
+      "report",
+      "design"
+    ],
+    "url": "https://www.visme.co"
+  },
+  {
+    "name": "Figma",
+    "category": "UI Design",
+    "description": "Collaborative interface design and prototyping.",
+    "keywords": [
+      "design",
+      "ui",
+      "ux",
+      "prototype",
+      "wireframe",
+      "mockup"
+    ],
+    "url": "https://www.figma.com"
+  },
+  {
+    "name": "Looka",
+    "category": "Logo Maker",
+    "description": "AI logo generator and brand kit.",
+    "keywords": [
+      "logo",
+      "logo maker",
+      "brand identity",
+      "branding"
+    ],
+    "url": "https://looka.com"
+  },
+  {
+    "name": "Brandmark",
+    "category": "Logo Maker",
+    "description": "Generates logo designs and brand colours with AI.",
+    "keywords": [
+      "logo",
+      "logo maker",
+      "branding"
+    ],
+    "url": "https://brandmark.io"
+  },
+  {
+    "name": "LogoMakr",
+    "category": "Logo Maker",
+    "description": "Simple online editor for making logos.",
+    "keywords": [
+      "logo",
+      "logo maker",
+      "icon"
+    ],
+    "url": "https://logomakr.com"
+  },
+  {
+    "name": "InVideo",
+    "category": "AI Video",
+    "description": "Turns text prompts and scripts into videos.",
+    "keywords": [
+      "video",
+      "text to video",
+      "video maker",
+      "marketing video"
+    ],
+    "url": "https://invideo.io"
+  },
+  {
+    "name": "Pictory",
+    "category": "AI Video",
+    "description": "Converts articles and scripts into short videos.",
+    "keywords": [
+      "video",
+      "text to video",
+      "blog to video",
+      "captions"
+    ],
+    "url": "https://pictory.ai"
+  },
+  {
+    "name": "Synthesia",
+    "category": "AI Video",
+    "description": "Creates presenter videos from text using AI avatars.",
+    "keywords": [
+      "video",
+      "text to video",
+      "ai avatar",
+      "training video"
+    ],
+    "url": "https://www.synthesia.io"
+  },
+  {
+    "name": "Runway",
+    "category": "AI Video",
+    "description": "Generative AI for creating and editing video.",
+    "keywords": [
+      "video",
+      "text to video",
+      "image to video",
+      "video editing"
+    ],
+    "url": "https://runwayml.com"
+  },
+  {
+    "name": "Lumen5",
+    "category": "AI Video",
+    "description": "Turns blog posts and text into videos.",
+    "keywords": [
+      "video",
+      "text to video",
+      "blog to video"
+    ],
+    "url": "https://lumen5.com"
+  },
+  {
+    "name": "CapCut",
+    "category": "Video Editing",
+    "description": "Video editor with auto captions and effects.",
+    "keywords": [
+      "video",
+      "video editing",
+      "captions",
+      "reels"
+    ],
+    "url": "https://www.capcut.com"
+  },
+  {
+    "name": "Kapwing",
+    "category": "Video Editing",
+    "description": "Browser-based video editor with subtitles.",
+    "keywords": [
+      "video",
+      "video editing",
+      "subtitles",
+      "meme"
+    ],
+    "url": "https://www.kapwing.com"
+  },
+  {
+    "name": "remove.bg",
+    "category": "Image Editing",
+    "description": "Removes image backgrounds automatically.",
+    "keywords": [
+      "background removal",
+      "remove background",
+      "photo",
+      "image"
+    ],
+    "url": "https://www.remove.bg"
+  },
+  {
+    "name": "Photopea",
+    "category": "Image Editing",
+    "description": "Free browser photo editor that opens PSD files.",
+    "keywords": [
+      "photo",
+      "photo editing",
+      "image editing",
+      "psd"
+    ],
+    "url": "https://www.photopea.com"
+  },
+  {
+    "name": "ChatGPT",
+    "category": "AI Assistant",
+    "description": "Conversational assistant for writing, ideas and code.",
+    "keywords": [
+      "chatbot",
+      "writing",
+      "ai assistant",
+      "coding",
+      "brainstorming"
+    ],
+    "url": "https://chatgpt.com"
+  },
+  {
+    "name": "Grammarly",
+    "category": "Writing",
+    "description": "Checks grammar, spelling and tone.",
+    "keywords": [
+      "grammar",
+      "spelling",
+      "proofreading",
+      "writing"
+    ],
+    "url": "https://www.grammarly.com"
+  },
+  {
+    "name": "QuillBot",
+    "category": "Writing",
+    "description": "Paraphrases and summarises text.",
+    "keywords": [
+      "paraphrase",
+      "summarize",
+      "rewrite",
+      "writing"
+    ],
+    "url": "https://quillbot.com"
+  },
+  {
+    "name": "ElevenLabs",
+    "category": "Audio",
+    "description": "Realistic AI voices generated from text.",
+    "keywords": [
+      "text to speech",
+      "voiceover",
+      "voice",
+      "audio"
+    ],
+    "url": "https://elevenlabs.io"
+  },
+  {
+    "name": "Otter.ai",
+    "category": "Transcription",
+    "description": "Records meetings and transcribes speech.",
+    "keywords": [
+      "speech to text",
+      "transcription",
+      "transcribe",
+      "meeting notes"
+    ],
+    "url": "https://otter.ai"
+  },
+  {
+    "name": "Descript",
+    "category": "Audio and Video",
+    "description": "Edit audio and video by editing the transcript.",
+    "keywords": [
+      "transcription",
+      "podcast",
+      "video editing",
+      "audio editing",
+      "speech to text"
+    ],
+    "url": "https://www.descript.com"
+  },
+  {
+    "name": "Audacity",
+    "category": "Audio",
+    "description": "Free open-source audio recorder and editor.",
+    "keywords": [
+      "audio",
+      "audio editing",
+      "recording",
+      "podcast"
+    ],
+    "url": "https://www.audacityteam.org"
+  },
+  {
+    "name": "Notion",
+    "category": "Productivity",
+    "description": "Notes, documents and databases in one workspace.",
+    "keywords": [
+      "notes",
+      "documents",
+      "wiki",
+      "task management"
+    ],
+    "url": "https://www.notion.com"
+  },
+  {
+    "name": "Trello",
+    "category": "Project Management",
+    "description": "Kanban boards for organising tasks.",
+    "keywords": [
+      "task management",
+      "project management",
+      "kanban",
+      "todo"
+    ],
+    "url": "https://trello.com"
+  },
+  {
+    "name": "Slack",
+    "category": "Communication",
+    "description": "Channel-based team messaging.",
+    "keywords": [
+      "team chat",
+      "messaging",
+      "collaboration"
+    ],
+    "url": "https://slack.com"
+  },
+  {
+    "name": "Zoom",
+    "category": "Communication",
+    "description": "Online meetings and webinars.",
+    "keywords": [
+      "meetings",
+      "webinar",
+      "conference call"
+    ],
+    "url": "https://zoom.us"
+  },
+  {
+    "name": "Loom",
+    "category": "Screen Recording",
+    "description": "Record your screen and camera and share a link.",
+    "keywords": [
+      "screen recording",
+      "screen recorder",
+      "recording"
+    ],
+    "url": "https://www.loom.com"
+  },
+  {
+    "name": "OBS Studio",
+    "category": "Screen Recording",
+    "description": "Free software for recording and live streaming.",
+    "keywords": [
+      "screen recording",
+      "live streaming",
+      "recording"
+    ],
+    "url": "https://obsproject.com"
+  },
+  {
+    "name": "GitHub",
+    "category": "Development",
+    "description": "Hosts Git repositories and code reviews.",
+    "keywords": [
+      "git",
+      "code",
+      "repository",
+      "version control"
+    ],
+    "url": "https://github.com"
+  },
+  {
+    "name": "Visual Studio Code",
+    "category": "Development",
+    "description": "Free source code editor.",
+    "keywords": [
+      "code",
+      "code editor",
+      "coding",
+      "programming"
+    ],
+    "url": "https://code.visualstudio.com"
+  },
+  {
+    "name": "Postman",
+    "category": "Development",
+    "description": "Build and test APIs.",
+    "keywords": [
+      "api",
+      "api testing",
+      "rest"
+    ],
+    "url": "https://www.postman.com"
+  },
+  {
+    "name": "Wix",
+    "category": "Website Builder",
+    "description": "Build websites without code.",
+    "keywords": [
+      "website",
+      "website builder",
+      "landing page"
+    ],
+    "url": "https://www.wix.com"
+  },
+  {
+    "name": "WordPress",
+    "category": "Website Builder",
+    "description": "Open-source system for websites and blogs.",
+    "keywords": [
+      "website",
+      "blog",
+      "cms",
+      "website builder"
+    ],
+    "url": "https://wordpress.org"
+  },
+  {
+    "name": "Mailchimp",
+    "category": "Marketing",
+    "description": "Email marketing campaigns and newsletters.",
+    "keywords": [
+      "email",
+      "email marketing",
+      "newsletter",
+      "marketing"
+    ],
+    "url": "https://mailchimp.com"
+  },
+  {
+    "name": "Google Forms",
+    "category": "Forms",
+    "description": "Create surveys and quizzes.",
+    "keywords": [
+      "form",
+      "survey",
+      "quiz",
+      "feedback"
+    ],
+    "url": "https://www.google.com/forms/about/"
+  },
+  {
+    "name": "Gamma",
+    "category": "Presentation",
+    "description": "Generates presentations from text with AI.",
+    "keywords": [
+      "presentation",
+      "slides",
+      "deck"
+    ],
+    "url": "https://gamma.app"
+  },
+  {
+    "name": "Prezi",
+    "category": "Presentation",
+    "description": "Zooming, non-linear presentations.",
+    "keywords": [
+      "presentation",
+      "slides"
+    ],
+    "url": "https://prezi.com"
+  }
+]
